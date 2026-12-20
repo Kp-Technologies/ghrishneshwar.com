@@ -1555,3 +1555,986 @@ hr {
         display: none;
     }
 }
+
+/* Temple-inspired responsive design refresh */
+:root {
+    --temple-ivory: #fbf7ef;
+    --temple-sand: #eee3d2;
+    --temple-saffron: #b94b18;
+    --temple-gold: #ad8242;
+    --temple-ink: #32251e;
+    --temple-muted: #76675d;
+    --temple-line: #dfd1bd;
+    --temple-dark: #351c16;
+    --temple-serif: Georgia, "Times New Roman", serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: clip;
+}
+
+body {
+    overflow-x: clip;
+    background: var(--temple-ivory);
+    color: var(--temple-ink);
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--temple-saffron);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    border-bottom: 1px solid var(--temple-line);
+    background: rgba(251, 247, 239, .97);
+    box-shadow: none;
+    backdrop-filter: blur(12px);
+}
+
+.ghrishneshwarnavbar {
+    width: min(100% - 2.5rem, 1480px);
+    min-height: 78px;
+    margin: 0 auto;
+    padding: .65rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: transparent;
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.navbar-brand img {
+    width: auto;
+    height: 54px;
+    max-width: 74px;
+    object-fit: contain;
+}
+
+.navbar-brand::after {
+    display: block;
+    max-width: 190px;
+    margin-left: .65rem;
+    color: var(--temple-dark);
+    content: "Grishneshwar Jyotirlinga Temple";
+    font-family: var(--temple-serif);
+    font-size: .98rem;
+    line-height: 1.2;
+}
+
+.navLinks,
+.navLinks.collapse {
+    display: block !important;
+    flex: 1 1 auto;
+    visibility: visible;
+}
+
+.navLinks .navbar-nav {
+    align-items: center;
+    justify-content: flex-end;
+    gap: .25rem;
+}
+
+.navLinks .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .28rem;
+    padding: .55rem .42rem;
+    color: var(--temple-ink);
+    font-family: Arial, sans-serif;
+    font-size: .78rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.navLinks .nav-link:hover,
+.navLinks .nav-link:focus-visible {
+    color: var(--temple-saffron);
+}
+
+.nav-icon {
+    display: inline-flex;
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    color: var(--temple-gold);
+}
+
+.nav-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.vego-sidebar .nav-icon {
+    flex-basis: 18px;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.vego-sidebar .sblinkicon.nav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--temple-saffron);
+}
+
+.navLinks a[href$="#contactus"] {
+    padding-right: .9rem;
+    padding-left: .9rem;
+    border: 1px solid var(--temple-saffron);
+    color: var(--temple-saffron);
+}
+
+.navLinks a[href$="#contactus"]:hover {
+    background: var(--temple-saffron);
+    color: #fff;
+}
+
+.togglerimg {
+    display: none !important;
+}
+
+.defaultcard {
+    width: min(100% - 3rem, 1180px);
+    margin: 0 auto;
+    padding: clamp(2.5rem, 6vw, 5rem) 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.heading {
+    padding: 0 0 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.heading h2,
+.heading h5 {
+    margin: 0;
+    color: var(--temple-ink);
+    font-family: var(--temple-serif);
+    font-size: clamp(1.7rem, 3vw, 2.45rem);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.headingunderline {
+    width: 3.5rem;
+    height: 2px;
+    margin-top: 1rem;
+    background: var(--temple-gold);
+}
+
+.section-kicker,
+.eyebrow {
+    margin: 0 0 .6rem;
+    color: var(--temple-gold);
+    font-family: Arial, sans-serif;
+    font-size: .74rem;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+#home {
+    min-height: min(780px, 86svh);
+    background: var(--temple-dark);
+}
+
+#home .defaultcard.mainhome {
+    width: 100%;
+    min-height: inherit;
+    margin: 0;
+    padding: clamp(5rem, 11vw, 9.5rem) 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fffaf0;
+    text-align: center;
+    background-color: var(--temple-dark);
+    background-image:
+        linear-gradient(90deg, rgba(28, 17, 13, .78), rgba(40, 23, 16, .38) 57%, rgba(32, 19, 13, .34)),
+        linear-gradient(0deg, rgba(26, 15, 11, .38), transparent 50%),
+        url("../images/optimized/pic1.jpg");
+    background-position: center 56%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.maintxt {
+    width: min(100%, 900px);
+    text-align: center;
+}
+
+.maintxt h1 {
+    margin: .2rem 0 .55rem;
+    color: #fffaf0;
+    font-family: var(--temple-serif);
+    font-size: clamp(2.65rem, 7vw, 6.2rem);
+    font-weight: 500;
+    line-height: 1.06;
+    text-wrap: balance;
+}
+
+.maintxt h2 {
+    margin: .6rem 0;
+    color: #f3d9ae;
+    font-family: var(--temple-serif);
+    font-size: clamp(1.55rem, 3.1vw, 2.45rem);
+    font-weight: 400;
+}
+
+.hero-intro,
+.hero-location {
+    margin: .7rem auto 0;
+    color: rgba(255, 250, 240, .91);
+    font-family: Arial, sans-serif;
+    font-size: clamp(.95rem, 1.5vw, 1.1rem);
+}
+
+.hero-location {
+    color: #f3d9ae;
+    font-size: .87rem;
+}
+
+.mainbtn {
+    width: auto;
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem;
+}
+
+.mainbtn .btn,
+.contactbtn .btn,
+.map-actions .btn {
+    min-height: 48px;
+    padding: .7rem 1.35rem;
+    border: 1px solid var(--temple-saffron);
+    border-radius: 2px;
+    background: var(--temple-saffron);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: .9rem;
+    font-weight: 700;
+}
+
+.mainbtn .btn-outline-light {
+    border-color: rgba(255, 250, 240, .8);
+    background: rgba(28, 17, 13, .18);
+}
+
+.about-section {
+    background: var(--temple-sand);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: minmax(240px, .8fr) 1.2fr;
+    align-items: center;
+    gap: clamp(2rem, 8vw, 7rem);
+}
+
+.about-content .heading {
+    margin: 0;
+}
+
+.about-copy {
+    max-width: 690px;
+    color: #514238;
+    font-size: 1.06rem;
+}
+
+.about-copy p {
+    margin: 0 0 1rem;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: .5rem;
+    color: var(--temple-saffron);
+    font-family: Arial, sans-serif;
+    font-size: .88rem;
+    font-weight: 700;
+}
+
+#vipguests,
+#photogallery,
+#pujas,
+#timetable,
+#nearbyplaces,
+#contactus,
+#seemaps {
+    scroll-margin-top: 6rem;
+}
+
+#vipguests .carousel {
+    overflow: visible;
+    background: transparent;
+}
+
+#vipguests .carousel-indicators,
+#vipguests .carousel-control-prev,
+#vipguests .carousel-control-next {
+    display: none;
+}
+
+#vipguests .carousel-inner {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    overflow: visible;
+}
+
+#vipguests .carousel-item {
+    width: auto;
+    margin: 0;
+    display: block !important;
+    float: none;
+    background: #261b17;
+}
+
+#vipguests .carousel-item img {
+    width: 100%;
+    height: clamp(180px, 22vw, 300px);
+    object-fit: contain;
+    background: #261b17;
+    cursor: zoom-in;
+}
+
+#carouselExampleControls .carousel-item img {
+    width: 100%;
+    height: clamp(330px, 52vw, 610px);
+    object-fit: cover;
+    background: var(--temple-dark);
+}
+
+.imges1 {
+    width: 100%;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.img-item {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    background: var(--temple-sand);
+}
+
+.img-item img {
+    width: 100%;
+    height: clamp(170px, 19vw, 250px);
+    display: block;
+    border-radius: 0;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform .35s ease;
+}
+
+.img-item:hover img {
+    transform: scale(1.035);
+}
+
+.modal-content {
+    border: 1px solid rgba(255, 255, 255, .16);
+    border-radius: 2px;
+    background: #1c1512;
+}
+
+.modal-header {
+    color: white;
+}
+
+.modal-body {
+    padding: .5rem;
+}
+
+#modalImage {
+    max-height: 78vh;
+    object-fit: contain;
+}
+
+.modal-nav-btn {
+    padding: .6rem .9rem;
+    border: 1px solid rgba(255, 255, 255, .45);
+    background: rgba(36, 24, 18, .8);
+}
+
+.temple-timings {
+    margin: 0;
+    border-color: var(--temple-line);
+    color: var(--temple-ink);
+    font-family: Arial, sans-serif;
+}
+
+.temple-timings thead th {
+    background: var(--temple-dark);
+    color: #fffaf0;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.temple-timings th,
+.temple-timings td {
+    min-width: 150px;
+    padding: .85rem 1rem;
+    vertical-align: middle;
+}
+
+.timing-note,
+.timing-footnote {
+    color: var(--temple-muted);
+    font-family: Arial, sans-serif;
+    font-size: .9rem;
+}
+
+.timing-footnote {
+    margin: 1rem 0 0;
+    padding: 1rem 1.15rem;
+    border-left: 3px solid var(--temple-gold);
+    background: var(--temple-sand);
+}
+
+.note {
+    width: 100%;
+    margin: 1.2rem 0 0;
+    border: 0;
+    border-left: 3px solid var(--temple-gold);
+    border-radius: 0;
+    background: var(--temple-sand);
+    box-shadow: none;
+}
+
+.note p {
+    padding: 1rem 1.2rem;
+    color: var(--temple-ink);
+    font-family: Arial, sans-serif;
+    font-size: .92rem;
+    font-weight: 500;
+    text-align: left;
+}
+
+.puja-contact {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem;
+    font-family: Arial, sans-serif;
+}
+
+.puja-contact p {
+    width: 100%;
+    margin: 0;
+    color: var(--temple-muted);
+    font-size: .9rem;
+}
+
+.puja-contact a {
+    padding: .65rem .9rem;
+    border: 1px solid var(--temple-saffron);
+    color: var(--temple-saffron);
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.puja-contact a:hover {
+    background: var(--temple-saffron);
+    color: #fff;
+}
+
+.contact-cont {
+    width: 100%;
+    margin: 1.5rem 0 0;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    border: 1px solid var(--temple-line);
+    border-radius: 0;
+    background: #fffdf8;
+    box-shadow: none;
+    text-align: left;
+}
+
+.profile-pic {
+    margin: 0;
+}
+
+.profile-pic img {
+    width: 116px;
+    height: 116px;
+    border: 0;
+    object-fit: cover;
+}
+
+.contact-cont p {
+    margin-bottom: .35rem;
+    color: var(--temple-ink);
+}
+
+.info1 p {
+    font-family: var(--temple-serif);
+    font-size: 1.4rem;
+}
+
+.infodes p,
+.infodes span {
+    color: var(--temple-muted);
+    font-family: Arial, sans-serif;
+    font-size: .87rem;
+}
+
+.info2 {
+    width: fit-content;
+    margin: .4rem 1.5rem .3rem 0;
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    color: var(--temple-saffron);
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+}
+
+.info2 img {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+.contactbtn {
+    margin-top: .65rem;
+}
+
+.map {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--temple-line);
+    background: var(--temple-sand);
+}
+
+.map iframe {
+    width: 100%;
+    min-height: 350px;
+    display: block;
+    border: 0;
+}
+
+.map-actions {
+    padding-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.map-actions p {
+    margin: 0;
+    color: var(--temple-muted);
+}
+
+#nearbycards > .defaultcard {
+    padding-bottom: 1rem;
+}
+
+.hotelsnearby {
+    width: min(100% - 3rem, 1180px);
+    margin: 0 auto 1.2rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.placecard-c.defaultcard {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--temple-line);
+    background: #fffdf8;
+    box-shadow: none;
+}
+
+.placecard {
+    min-height: 210px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(150px, .9fr) 1.1fr;
+    gap: 1rem;
+}
+
+.placeimg {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--temple-sand);
+}
+
+.placeimg img,
+.hotelimg img {
+    width: 100%;
+    height: 100%;
+    min-height: 210px;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+.placeinfo {
+    min-width: 0;
+    margin: 0;
+    padding: 1.2rem 1.2rem 1rem 0;
+}
+
+.placename p {
+    margin: 0 0 .55rem;
+    color: var(--temple-ink);
+    font-family: var(--temple-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.placeinfo p,
+.placeinfo span,
+.placeinfo a {
+    font-family: Arial, sans-serif;
+}
+
+.placetime span,
+.phoneno span {
+    color: var(--temple-muted);
+    font-size: .82rem;
+}
+
+.ratings {
+    align-items: center;
+}
+
+.ratings img {
+    width: 13px;
+    height: 13px;
+}
+
+.ratings p {
+    margin: 0 0 0 .2rem;
+}
+
+.phoneno a {
+    color: var(--temple-saffron);
+    text-decoration: none;
+}
+
+.linkmap a {
+    color: var(--temple-saffron);
+    font-weight: 700;
+}
+
+.addresshotel {
+    min-height: 46px;
+    padding: .7rem 1rem;
+    border-top: 1px solid var(--temple-line);
+    color: var(--temple-muted);
+    font-family: Arial, sans-serif;
+}
+
+.clicktomore {
+    padding: .7rem 1rem;
+    border-top: 1px solid var(--temple-line);
+    border-radius: 0;
+    background: var(--temple-dark);
+}
+
+.clicktomore a {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: .85rem;
+}
+
+.info-cont,
+#nearbycards {
+    padding-bottom: 3rem;
+}
+
+.info-place {
+    padding: 0 1.5rem 1rem;
+}
+
+.info-place li {
+    margin-bottom: .75rem;
+    color: #514238;
+    font-size: 1rem;
+}
+
+.timetableimg img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+}
+
+#myBtn {
+    right: 1rem;
+    bottom: 1rem;
+    padding: .75rem;
+    border-radius: 2px;
+    background: var(--temple-saffron);
+}
+
+@media (max-width: 1399.98px) {
+    .ghrishneshwarnavbar { min-height: 72px; }
+    .navLinks,
+    .ghrishneshwarnavbar .navLinks.collapse { display: none !important; }
+    .togglerimg {
+        width: 44px;
+        height: 44px;
+        margin-left: auto;
+        padding: 10px;
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        border: 1px solid var(--temple-line);
+        border-radius: 2px;
+        background: var(--temple-sand);
+        box-shadow: none;
+        cursor: pointer;
+    }
+    .togglerimg:hover,
+    .togglerimg:focus-visible {
+        border-color: var(--temple-gold);
+        background: #e8dac4;
+    }
+    .togglerimg:focus-visible {
+        outline: 2px solid var(--temple-saffron);
+        outline-offset: 3px;
+    }
+    .togglerimg span {
+        display: block;
+        width: 21px;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--temple-saffron);
+    }
+    .navbar-brand img { height: 48px; }
+    #mySidebar {
+        top: 1rem;
+        right: 1rem;
+        bottom: auto;
+        width: min(88vw, 380px) !important;
+        height: auto;
+        max-height: calc(100dvh - 2rem);
+        padding: .5rem 1rem 1rem;
+        border: 1px solid var(--temple-line);
+        border-radius: 2px;
+        background: var(--temple-ivory);
+    }
+    .vego-sidebar .sidebarlink { padding: .7rem .4rem; border-bottom: 1px solid var(--temple-line); }
+    .sblinktxt p { color: var(--temple-ink); font-family: Arial, sans-serif; font-size: .9rem; }
+    .about-content { grid-template-columns: 1fr; gap: 1rem; }
+    .about-content .heading { padding-bottom: .5rem; }
+}
+
+@media (max-width: 700px) {
+    .ghrishneshwarnavbar { width: min(100% - 2rem, 1480px); }
+    .togglerimg {
+        flex: 0 0 44px;
+        margin-right: .1rem;
+    }
+    .defaultcard,
+    .hotelsnearby { width: min(100% - 2rem, 1180px); }
+    #home { min-height: min(720px, 82svh); }
+    #home .defaultcard.mainhome { padding: 5rem 1.25rem; background-position: 55% center; }
+    .mainbtn { width: 100%; }
+    .mainbtn a { flex: 1 1 145px; max-width: 210px; }
+    .mainbtn .btn { width: 100%; }
+    .imges1 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+    .img-item img { height: clamp(145px, 40vw, 230px); }
+    #vipguests .carousel-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+    #vipguests .carousel-item img { height: clamp(145px, 40vw, 230px); }
+    #carouselExampleControls .carousel-item img { height: 66vw; min-height: 250px; }
+    .hotelsnearby { grid-template-columns: 1fr; gap: .9rem; }
+    .placecard { grid-template-columns: minmax(110px, .8fr) 1.2fr; gap: .8rem; }
+    .placeimg img,
+    .hotelimg img { min-height: 190px; }
+    .placeinfo { padding: .9rem .75rem .8rem 0; }
+    .placename p { font-size: 1.1rem; }
+    .contact-cont { align-items: flex-start; padding: 1.3rem; gap: 1rem; }
+    .profile-pic img { width: 76px; height: 76px; }
+    .map iframe { min-height: 300px; }
+}
+
+@media (max-width: 420px) {
+    .defaultcard,
+    .hotelsnearby { width: min(100% - 1.25rem, 1180px); }
+    .navbar-brand::after { content: "Grishneshwar"; max-width: 125px; font-size: .9rem; }
+    .placecard { grid-template-columns: 1fr; }
+    .placeimg img,
+    .hotelimg img { height: 190px; min-height: 190px; }
+    .placeinfo { padding: .2rem 1rem 1rem; }
+    .contact-cont { display: block; text-align: center; }
+    .profile-pic { margin-bottom: 1rem; }
+    .info2 { justify-content: center; margin-right: .7rem; margin-left: .7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *,
+    *::before,
+    *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+.breadcrumbs {
+    width: min(100% - 3rem, 1180px);
+    margin: 0 auto;
+    padding: .8rem 0;
+    color: var(--temple-muted);
+    font-family: Arial, sans-serif;
+    font-size: .78rem;
+}
+
+.breadcrumbs ol {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .55rem;
+    list-style: none;
+}
+
+.breadcrumbs li + li::before {
+    content: "/";
+    margin-right: .55rem;
+    color: var(--temple-gold);
+}
+
+.breadcrumbs a {
+    color: var(--temple-saffron);
+}
+
+.page-intro {
+    width: min(100% - 3rem, 1180px);
+    margin: 0 auto;
+    padding: .5rem 0 1.5rem;
+}
+
+.page-intro h1 {
+    margin: 0;
+    color: var(--temple-ink);
+    font-family: var(--temple-serif);
+    font-size: clamp(1.7rem, 4vw, 2.8rem);
+    font-weight: 500;
+    line-height: 1.16;
+    text-wrap: balance;
+}
+
+.site-footer {
+    padding: 3rem max(1.5rem, calc((100% - 1180px) / 2)) 1rem;
+    background: var(--temple-dark);
+    color: #f7eee2;
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr 1fr;
+    gap: clamp(2rem, 6vw, 5rem);
+}
+
+.footer-identity img {
+    width: auto;
+    height: 48px;
+    object-fit: contain;
+}
+
+.footer-identity p,
+.footer-contact p,
+.footer-copyright {
+    color: #d7c6b7;
+    font-family: Arial, sans-serif;
+    font-size: .85rem;
+}
+
+.footer-title {
+    margin: 1rem 0 .45rem;
+    color: white !important;
+    font-family: var(--temple-serif) !important;
+    font-size: 1.25rem !important;
+}
+
+.footer-inner nav,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .45rem;
+}
+
+.footer-inner h2 {
+    margin: 0 0 .5rem;
+    color: #f3d9ae;
+    font-family: var(--temple-serif);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.footer-inner a {
+    color: #f7eee2;
+    font-family: Arial, sans-serif;
+    font-size: .85rem;
+}
+
+.footer-inner a:hover {
+    color: #f3d9ae;
+}
+
+.footer-copyright {
+    margin: 2rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(247, 238, 226, .2);
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .breadcrumbs { width: min(100% - 2rem, 1180px); }
+    .page-intro { width: min(100% - 2rem, 1180px); }
+    .site-footer { padding: 2.5rem 1rem 1rem; }
+    .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem 1rem; }
+    .footer-identity { grid-column: 1 / -1; }
+}
+
+@media (max-width: 420px) {
+    .footer-inner { grid-template-columns: 1fr; }
+    .footer-identity { grid-column: auto; }
+}
